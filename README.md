@@ -37,7 +37,7 @@ The application follows a multi-agent architecture orchestrated using LangGraph.
 | LangGraph | Multi-agent workflow orchestration |
 | LangChain | LLM integration |
 | Groq | LLM inference |
-| Llama 3.3 70B | Language model |
+| openai/gpt-oss-120b | Language model |
 | PostgreSQL | Conversation memory |
 | Streamlit | User interface |
 | Tavily API | Web search integration |
