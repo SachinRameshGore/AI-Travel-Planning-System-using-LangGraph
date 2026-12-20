@@ -52,7 +52,7 @@ flowchart TD
 | LangGraph | Multi-agent workflow orchestration |
 | LangChain | LLM integration |
 | Groq | LLM inference |
-| GPT-OSS 120B | Default language model |
+| openai/gpt-oss-120b | Language model |
 | Pydantic | Structured output and data validation |
 | PostgreSQL | Graph checkpoint and conversation state persistence |
 | Psycopg | PostgreSQL connection pooling |
